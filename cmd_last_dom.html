@@ -1,0 +1,738 @@
+<html lang="zh-CN"><head><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>
+	DM
+</title><link rel="stylesheet" href="assets/plugins/animate/animate.min.css"><link rel="stylesheet" href="assets/css/font-awesome.min.css"><link rel="stylesheet" href="assets/css/bootstrap.min.css"><link rel="stylesheet" href="assets/css/default.css"><link rel="stylesheet" href="assets/css/media.css"><link rel="stylesheet" href="assets/css/common.css"><link href="/app_themes/resources/darker/darker.common.css?v=2608191252" rel="stylesheet" type="text/css"><link href="/new/assets/css/themes/darker/darker.left.css?v=2608191252" rel="stylesheet" type="text/css"><link rel="stylesheet" href="assets/css/main.css"><link rel="stylesheet" href="assets/css/print.css">
+    <style>
+        .panel-prebet .panel-prebet-info .list-group li.list-group-score .oddschg {
+            background: #fff8bf;
+            font-size: 16px;
+            padding: 0 4px 0 4px;
+        }
+
+        .panel-forecast i.fa-refresh {
+            margin-top: 3px;
+        }
+
+        .panel-forecast i.fa-dollar {
+            margin-right: 5px;
+        }
+
+        .ref_payout {
+            display: none !important;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        .adsConatiner img {
+            margin: 5px 0px;
+            width: 100%;
+            height: 55px;
+            border-radius: 4px;
+        }
+    </style>
+    <script type="text/javascript">
+        function getUrlParameter(name) {
+            var urlParam, urlArr;
+
+            urlParam = document.location.search;
+
+            if (typeof urlParam === 'undefined' || urlParam.split("?").length < 2) {
+                return "";
+            }
+
+            urlArr = urlParam.split("?")[1].split("&");
+
+            for (var i = 0; i < urlArr.length; i++) {
+                var param = urlArr[i].split("=");
+                if (name == param[0]) {
+                    return param[1];
+                }
+            }
+
+            return "";
+        };
+
+        var hotDate = getUrlParameter("date");
+        var hotSportType = getUrlParameter("sportType");
+        var hotGroupId = getUrlParameter("groupId");
+        var isTriggerHotEvent = false;
+        var hotMarketType = getUrlParameter("mType");
+        var isHotMarketTypeEarly = false;
+        var hotOddsType = getUrlParameter("oddsType");
+        var isHotMarketTypeRunning = false;
+
+        if (hotDate != "") {
+            isTriggerHotEvent = true;
+            if (hotMarketType == "1") {
+                isHotMarketTypeEarly = true;
+            } else if (hotMarketType == "3") {
+                isHotMarketTypeRunning = true;
+            }
+        }
+    </script>
+</head>
+<body class="home vi-VN leftempty">
+    <div class="content">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-3 no-padding">
+                    <div class="left" id="left" style="height: 1032px; min-height: 1032px;">
+                        <div class="panel-group" id="accordion1" role="tablist" aria-multiselectable="true">
+                            
+                            <div class="panel panel-default panel-profile">
+                                <div class="panel-heading" role="tab" id="heading1">
+                                    <table class="table table-condensed table-profile">
+                                        <tbody>
+                                            <tr>
+                                                <td rowspan="2"><i class="fa fa-user-circle-o"></i></td>
+                                                <td class="text-left"><span id="user-name">k56k11506209</span></td>
+                                                <td><a id="refresh-userinfo" href="javascript:;"><i class="fa fa-refresh"></i></a>
+                                                    <i id="loading-userinfo" class="hidden">
+                                                        <img src="/app_themes/resources/images/loading-red.gif"></i></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="text-left"><span class="user-currency">VD</span><span class="user-balance">0.00</span></td>
+                                                <td>
+                                                    <a href="#collapse1" id="toggle-userinfo" role="button" data-toggle="collapse" aria-expanded="true" aria-controls="collapse1">
+                                                        <i class="fa fa-chevron-down"></i></a></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div id="collapse1" class="panel-collapse collapse" role="tabpanel" aria-labelledby="heading1">
+                                    <div class="panel-body panel-userinfo">
+                                        <table class="table table-condensed table-userinfo" id="table-userinfo" data-expanded="1">
+                                            <tbody>
+                                                <tr>
+                                                    <td class="valign-center-im">Tiền mặt</td>
+                                                    <td class="text-right valign-center-im"><span id="given-credit">0.00</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="valign-center-im">Cược đang chờ kết qủa</td>
+                                                    <td class="text-right valign-center-im"><span id="outstanding">0.00</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="valign-center-im">Tiền cược</td>
+                                                    <td class="text-right valign-center-im"><span class="user-currency">VD</span><span class="user-balance">0.00</span></td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="valign-center-im"><span>truy cập lần cuối</span></td>
+                                                    <td class="text-right valign-center-im"><span id="last-login">08/19/2026 12:12:19</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="panel panel-defaul panel-btn hidden">
+                                <div class="btn-groups">
+                                    <button class="btn btn-brown" id="btn-classic" style="width: 100%;">Chế độ xem Cổ Điển</button>
+                                </div>
+                            </div>
+                            
+                            <div class="panel panel-default">
+                                <div id="panel-placebet" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading2">
+                                    <div class="panel-body">
+                                        <ul class="nav nav-tabs nav-justified" id="" role="tablist">
+                                            <li role="presentation" id="li-menu" class="active"><a href="#menu" aria-controls="menu" role="tab" data-toggle="tab" aria-expanded="true" title="MỤC LỤC">MỤC LỤC</a></li>
+                                            <li role="presentation" id="li-prebet"><a href="#prebet" aria-controls="prebet" role="tab" data-toggle="tab" aria-expanded="false" title="BIÊN LAI CƯỢC">BIÊN LAI CƯỢC</a></li>
+                                            <li role="presentation" id="li-betlist"><a href="#betlist" aria-controls="betlist" role="tab" data-toggle="tab" aria-expanded="false" title="ĐẶT CƯỢC CỦA TÔI">ĐẶT CƯỢC CỦA TÔI<span class="badge betlist-sum" style="display: none;">0</span></a></li>
+                                        </ul>
+                                        <div class="tab-content">
+                                            <div role="tabpanel" class="tab-pane tab-menu fade active in" id="menu">
+                                                <div class="panel-group" id="accordion2" role="tablist" aria-multiselectable="true">
+                                                    
+                                                    <div class="panel panel-default panel-forecast ">
+                                                        <div class="panel-heading" role="tab" id="heading-forecast">
+                                                            <h4 class="panel-title title-jumbotron">
+                                                                <a role="button" href="javascript:;" aria-expanded="true" aria-controls="forecast-detail"><i class="fa fa-refresh pull-right"></i><i class="fa fa-dollar"></i><span>TÓM TẮT DỰ BÁO</span></a>
+                                                            </h4>
+                                                        </div>
+                                                        <div class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading-forecast">
+                                                            <div class="panel-body">
+                                                                <select id="sel-forecast" class="form-control pull-left sel-forecast">
+                                                                    <option value="0">Tất cả</option>
+                                                                    <option value="1">Trực tiếp</option>
+                                                                    <option value="2">Hôm nay</option>
+                                                                    <option value="3">Ngày mai</option>
+                                                                </select>
+                                                                <span class="pull-right text-light-red" id="forecast-detail"><span id="span-forecastsum">user-currency 0.00</span></span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    
+                                                    <div class="panel panel-default panel-running">
+                                                        <div class="panel-heading" role="tab" id="heading21">
+                                                            <h4 class="panel-title title-jumbotron">
+                                                                <a role="button" href="javascript:;" aria-expanded="true" aria-controls="collapse21"><span>TRONG TRẬN BÂY GIỜ</span></a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapse21" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading21">
+                                                            <div class="panel-body">
+                                                                <div class="list-group" id="running"><a href="javascript:;" class="list-group-item " s="S" b="1" m="Running"><i class="icon-bg icon-s"></i><span class="badge">6</span>bóng đá</a><a href="javascript:;" class="list-group-item " s="BB" b="1" m="Running"><i class="icon-bg icon-bb"></i><span class="badge">4</span>Bóng rổ</a><a href="javascript:;" class="list-group-item " s="TN" b="1" m="Running"><i class="icon-bg icon-tn"></i><span class="badge">9</span>Quần vợt</a><a href="javascript:;" class="list-group-item " s="CK" b="1" m="Running"><i class="icon-bg icon-ck"></i><span class="badge">2</span>Môn crikê</a><a href="javascript:;" class="list-group-item " s="VB" b="1" m="Running"><i class="icon-bg icon-vb"></i><span class="badge">2</span>Bóng chuyền</a><a href="javascript:;" class="list-group-item " s="BA" b="1" m="Running"><i class="icon-bg icon-ba"></i><span class="badge">4</span>Cầu lông</a><a href="javascript:;" class="list-group-item " s="BE" b="1" m="Running"><i class="icon-bg icon-be"></i><span class="badge">4</span>Bóng chày</a></div>
+                                                                
+                                                                <div class="list-group" id="liveCenterConatiner">
+                                                                    <a href="javascript:;" class="list-group-item list-group-item-lc"><span class="badge">6</span><i class="icon-lc"></i> Trực Tiếp</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    
+                                                    <div class="panel panel-default panel-sports" id="divSportByHighlight" style="display:none">
+                                                        <div class="panel-heading" role="tab" id="heading23">
+                                                            <h4 class="panel-title title-jumbotron">
+                                                                <a role="button" data-toggle="collapse" href="#collapse23" aria-expanded="true" aria-controls="collapse23"><span id="heading23_lang">Highlight</span><span class="caret"></span></a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapse23" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading23">
+                                                            <div class="panel-body">
+                                                                <ul class="nav nav-tabs nav-justified" role="tablist">
+                                                                    <li role="presentation" class="active"><a href="#TodayByHighlight" title="HÔM NAY" aria-controls="Today" role="tab" data-toggle="tab" aria-expanded="true">HÔM NAY</a></li>
+                                                                    <li role="presentation"><a href="#EarlyByHighlight" title="NGÀY MAI" aria-controls="Early" role="tab" data-toggle="tab" aria-expanded="false">NGÀY MAI</a></li>
+                                                                    <li role="presentation"><a href="#ParlayByHighlight" title="CƯỢC HỖN HỢP" aria-controls="Parlay" role="tab" data-toggle="tab" aria-expanded="false">CƯỢC HỖN HỢP</a></li>
+                                                                </ul>
+                                                                <div class="tab-content">
+                                                                    <div role="tabpanel" class="tab-pane fade active in" id="TodayByHighlight">
+                                                                        <div class="panel-group" id="accordionTodayByHighlight" role="tablist" aria-multiselectable="true">
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="tabpanel" class="tab-pane fade" id="EarlyByHighlight">
+                                                                        <div class="panel-group" id="accordionEarlyByHighlight" role="tablist" aria-multiselectable="true">
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="tabpanel" class="tab-pane fade" id="ParlayByHighlight">
+                                                                        <div class="panel-group" id="accordionParlayByHighlight" role="tablist" aria-multiselectable="true">
+                                                                            <div class="panel panel-default">
+                                                                                <div class="panel-heading" role="tab" id="heading-parlayByHighlight" hidden="">
+                                                                                    <h4 class="panel-title">
+                                                                                        <a href="#collapse-Parlay" role="button" data-toggle="collapse" aria-expanded="true" aria-controls="collapse-Parlay" data-parent="#accordionParlay">
+                                                                                            <span class="badge pull-right"></span><span></span></a>
+                                                                                    </h4>
+                                                                                </div>
+                                                                                <div id="collapse-ParlayByHighlight" class="parlayMenu panel-collapse collapse in" role="tabpanel" aria-labelledby="heading-parlay">
+                                                                                    <div class="panel-body">
+                                                                                        <div class="list-group">
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    
+                                                    <div class="panel panel-default panel-sports" id="divSport">
+                                                        <div class="panel-heading" role="tab" id="heading22">
+                                                            <h4 class="panel-title title-jumbotron">
+                                                                <a role="button" data-toggle="collapse" href="#collapse22" aria-expanded="true" aria-controls="collapse22"><span>THỂ THAO</span><span class="caret"></span></a>
+                                                            </h4>
+                                                        </div>
+                                                        <div id="collapse22" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading22">
+                                                            <div class="panel-body">
+                                                                <ul class="nav nav-tabs nav-justified" role="tablist">
+                                                                    <li role="presentation" class="active"><a href="#Today" title="HÔM NAY" aria-controls="Today" role="tab" data-toggle="tab" aria-expanded="true">HÔM NAY</a></li>
+                                                                    <li role="presentation"><a href="#Early" title="NGÀY MAI" aria-controls="Early" role="tab" data-toggle="tab" aria-expanded="false">NGÀY MAI</a></li>
+                                                                    <li role="presentation"><a href="#Parlay" title="CƯỢC HỖN HỢP" aria-controls="Parlay" role="tab" data-toggle="tab" aria-expanded="false">CƯỢC HỖN HỢP</a></li>
+                                                                </ul>
+                                                                <div class="tab-content">
+                                                                    <div role="tabpanel" class="tab-pane fade active in" id="Today">
+                                                                        <div class="panel-group" id="accordionToday" role="tablist" aria-multiselectable="true"><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-S"><h4 class="panel-title"><a href="#collapse-Today-S" role="button" data-toggle="collapse" aria-expanded="true" aria-controls="collapse-Today-S" data-parent="#accordionToday" s="S"><i class="icon-bg icon-s"></i><span class="badge pull-right">286</span><span>bóng đá</span></a></h4></div><div id="collapse-Today-S" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="heading-Today-S"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item active" s="S" b="1"><span class="badge">212</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="S" b="23"><span class="badge">83</span>1X2</a><a href="javascript:;" class="list-group-item" s="S" b="5"><span class="badge">79</span>Tỷ Số Chính Xác</a><a href="javascript:;" class="list-group-item" s="S" b="24"><span class="badge">87</span>Lẻ/Chẵn</a><a href="javascript:;" class="list-group-item" s="S" b="25"><span class="badge">79</span>Tổng Bàn thắng</a><a href="javascript:;" class="list-group-item" s="S" b="11"><span class="badge">59</span>Bàn đầu/Bàn cuối</a><a href="javascript:;" class="list-group-item" s="S" b="10"><span class="badge">57</span>Nửa trận / Toàn trận</a><a href="javascript:;" class="list-group-item" s="S" b="8"><span class="badge">74</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-BB"><h4 class="panel-title"><a href="#collapse-Today-BB" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-BB" data-parent="#accordionToday" s="BB"><i class="icon-bg icon-bb"></i><span class="badge pull-right">87</span><span>Bóng rổ</span></a></h4></div><div id="collapse-Today-BB" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-BB"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="BB" b="1"><span class="badge">49</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="BB" b="8"><span class="badge">38</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-TN"><h4 class="panel-title"><a href="#collapse-Today-TN" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-TN" data-parent="#accordionToday" s="TN"><i class="icon-bg icon-tn"></i><span class="badge pull-right">342</span><span>Quần vợt</span></a></h4></div><div id="collapse-Today-TN" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-TN"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="TN" b="1"><span class="badge">334</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="TN" b="8"><span class="badge">8</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-ES"><h4 class="panel-title"><a href="#collapse-Today-ES" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-ES" data-parent="#accordionToday" s="ES"><i class="icon-bg icon-es"></i><span class="badge pull-right">494</span><span>E-Sports</span></a></h4></div><div id="collapse-Today-ES" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-ES"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="ES" b="1"><span class="badge">494</span>Tất cả</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-CK"><h4 class="panel-title"><a href="#collapse-Today-CK" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-CK" data-parent="#accordionToday" s="CK"><i class="icon-bg icon-ck"></i><span class="badge pull-right">54</span><span>Môn crikê</span></a></h4></div><div id="collapse-Today-CK" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-CK"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="CK" b="1"><span class="badge">41</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="CK" b="8"><span class="badge">13</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-VB"><h4 class="panel-title"><a href="#collapse-Today-VB" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-VB" data-parent="#accordionToday" s="VB"><i class="icon-bg icon-vb"></i><span class="badge pull-right">12</span><span>Bóng chuyền</span></a></h4></div><div id="collapse-Today-VB" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-VB"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="VB" b="8"><span class="badge">12</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-BA"><h4 class="panel-title"><a href="#collapse-Today-BA" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-BA" data-parent="#accordionToday" s="BA"><i class="icon-bg icon-ba"></i><span class="badge pull-right">190</span><span>Cầu lông</span></a></h4></div><div id="collapse-Today-BA" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-BA"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="BA" b="1"><span class="badge">190</span>Tất cả</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-BE"><h4 class="panel-title"><a href="#collapse-Today-BE" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-BE" data-parent="#accordionToday" s="BE"><i class="icon-bg icon-be"></i><span class="badge pull-right">134</span><span>Bóng chày</span></a></h4></div><div id="collapse-Today-BE" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-BE"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="BE" b="1"><span class="badge">132</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="BE" b="8"><span class="badge">2</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-UF"><h4 class="panel-title"><a href="#collapse-Today-UF" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-UF" data-parent="#accordionToday" s="UF"><i class="icon-bg icon-uf"></i><span class="badge pull-right">32</span><span>Bóng bầu dục Mỹ</span></a></h4></div><div id="collapse-Today-UF" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-UF"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="UF" b="8"><span class="badge">32</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-RB"><h4 class="panel-title"><a href="#collapse-Today-RB" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-RB" data-parent="#accordionToday" s="RB"><i class="icon-bg icon-rb"></i><span class="badge pull-right">20</span><span>Bóng bầu dục Anh</span></a></h4></div><div id="collapse-Today-RB" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-RB"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="RB" b="1"><span class="badge">1</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="RB" b="8"><span class="badge">19</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-IH"><h4 class="panel-title"><a href="#collapse-Today-IH" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-IH" data-parent="#accordionToday" s="IH"><i class="icon-bg icon-ih"></i><span class="badge pull-right">39</span><span>Khúc côn cầu trên băng</span></a></h4></div><div id="collapse-Today-IH" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-IH"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="IH" b="1"><span class="badge">14</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="IH" b="8"><span class="badge">25</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-HK"><h4 class="panel-title"><a href="#collapse-Today-HK" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-HK" data-parent="#accordionToday" s="HK"><i class="icon-bg icon-hk"></i><span class="badge pull-right">10</span><span>Khúc côn cầu trên cỏ</span></a></h4></div><div id="collapse-Today-HK" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-HK"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="HK" b="1"><span class="badge">8</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="HK" b="8"><span class="badge">2</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-GF"><h4 class="panel-title"><a href="#collapse-Today-GF" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-GF" data-parent="#accordionToday" s="GF"><i class="icon-bg icon-gf"></i><span class="badge pull-right">14</span><span>Đánh gôn</span></a></h4></div><div id="collapse-Today-GF" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-GF"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="GF" b="8"><span class="badge">14</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-MT"><h4 class="panel-title"><a href="#collapse-Today-MT" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-MT" data-parent="#accordionToday" s="MT"><i class="icon-bg icon-mt"></i><span class="badge pull-right">8</span><span>Quyền Thái</span></a></h4></div><div id="collapse-Today-MT" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-MT"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="MT" b="1"><span class="badge">8</span>Tất cả</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-GP"><h4 class="panel-title"><a href="#collapse-Today-GP" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-GP" data-parent="#accordionToday" s="GP"><i class="icon-bg icon-gp"></i><span class="badge pull-right">28</span><span>Thể Thao Môtô</span></a></h4></div><div id="collapse-Today-GP" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-GP"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="GP" b="8"><span class="badge">28</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-NS"><h4 class="panel-title"><a href="#collapse-Today-NS" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-NS" data-parent="#accordionToday" s="NS"><i class="icon-bg icon-ns"></i><span class="badge pull-right">6</span><span>Bi-a/Bida</span></a></h4></div><div id="collapse-Today-NS" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-NS"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="NS" b="8"><span class="badge">6</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-BX"><h4 class="panel-title"><a href="#collapse-Today-BX" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-BX" data-parent="#accordionToday" s="BX"><i class="icon-bg icon-bx"></i><span class="badge pull-right">6</span><span>Đấm bốc/MMA</span></a></h4></div><div id="collapse-Today-BX" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-BX"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="BX" b="1"><span class="badge">3</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="BX" b="8"><span class="badge">3</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-HB"><h4 class="panel-title"><a href="#collapse-Today-HB" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-HB" data-parent="#accordionToday" s="HB"><i class="icon-bg icon-hb"></i><span class="badge pull-right">7</span><span>Bóng Ném</span></a></h4></div><div id="collapse-Today-HB" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-HB"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="HB" b="8"><span class="badge">7</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-BC"><h4 class="panel-title"><a href="#collapse-Today-BC" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-BC" data-parent="#accordionToday" s="BC"><i class="icon-bg icon-bc"></i><span class="badge pull-right">1</span><span>Bóng Đá Bãi Biển</span></a></h4></div><div id="collapse-Today-BC" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-BC"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="BC" b="8"><span class="badge">1</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-DT"><h4 class="panel-title"><a href="#collapse-Today-DT" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-DT" data-parent="#accordionToday" s="DT"><i class="icon-bg icon-dt"></i><span class="badge pull-right">4</span><span>Phi tiêu</span></a></h4></div><div id="collapse-Today-DT" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-DT"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="DT" b="8"><span class="badge">4</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-CY"><h4 class="panel-title"><a href="#collapse-Today-CY" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-CY" data-parent="#accordionToday" s="CY"><i class="icon-bg icon-cy"></i><span class="badge pull-right">18</span><span>Đua Xe Đạp</span></a></h4></div><div id="collapse-Today-CY" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-CY"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="CY" b="1"><span class="badge">13</span>Tất cả</a><a href="javascript:;" class="list-group-item" s="CY" b="8"><span class="badge">5</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-OT"><h4 class="panel-title"><a href="#collapse-Today-OT" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-OT" data-parent="#accordionToday" s="OT"><i class="icon-bg icon-ot"></i><span class="badge pull-right">5</span><span>Khác</span></a></h4></div><div id="collapse-Today-OT" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-OT"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="OT" b="8"><span class="badge">5</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-ET"><h4 class="panel-title"><a href="#collapse-Today-ET" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-ET" data-parent="#accordionToday" s="ET"><i class="icon-bg icon-et"></i><span class="badge pull-right">22</span><span>Giải Trí</span></a></h4></div><div id="collapse-Today-ET" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-ET"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="ET" b="8"><span class="badge">22</span>cược đội vô địch</a></div></div></div></div><div class="panel panel-default"><div class="panel-heading panel-heading-bg" role="tab" id="heading-Today-FB"><h4 class="panel-title"><a href="#collapse-Today-FB" role="button" data-toggle="collapse" aria-expanded="false" aria-controls="collapse-Today-FB" data-parent="#accordionToday" s="FB"><i class="icon-bg icon-fb"></i><span class="badge pull-right">9</span><span>Financial Bets</span></a></h4></div><div id="collapse-Today-FB" class="panel-collapse collapse " role="tabpanel" aria-labelledby="heading-Today-FB"><div class="panel-body"><div class="list-group"><a href="javascript:;" class="list-group-item" s="FB" b="1"><span class="badge">9</span>Tất cả</a></div></div></div></div></div>
+                                                                    </div>
+                                                                    <div role="tabpanel" class="tab-pane fade" id="Early">
+                                                                        <div class="panel-group" id="accordionEarly" role="tablist" aria-multiselectable="true">
+                                                                        </div>
+                                                                    </div>
+                                                                    <div role="tabpanel" class="tab-pane fade" id="Parlay">
+                                                                        <div class="panel-group" id="accordionParlay" role="tablist" aria-multiselectable="true">
+                                                                            <div class="panel panel-default">
+                                                                                <div class="panel-heading" role="tab" id="heading-parlay" hidden="">
+                                                                                    <h4 class="panel-title">
+                                                                                        <a href="#collapse-Parlay" role="button" data-toggle="collapse" aria-expanded="true" aria-controls="collapse-Parlay" data-parent="#accordionParlay">
+                                                                                            <span class="badge pull-right"></span><span></span></a>
+                                                                                    </h4>
+                                                                                </div>
+                                                                                <div id="collapse-Parlay" class="parlayMenu panel-collapse collapse in" role="tabpanel" aria-labelledby="heading-parlay">
+                                                                                    <div class="panel-body">
+                                                                                        <div class="list-group">
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    
+                                                    
+                                                </div>
+                                            </div>
+                                            <div role="tabpanel" class="tab-pane tab-menu fade" id="prebet">
+                                                <div class="panel panel-default panel-error" hidden="">
+                                                    <div class="list-group">
+                                                        <a href="javascript:;" class="list-group-item">Tài khoản quá giới hạn</a>
+                                                    </div>
+                                                    <div class="btn-groups">
+                                                        <button class="btn btn-brown" id="btn-error">Gửi</button>
+                                                    </div>
+                                                </div>
+                                                <div class="panel panel-default panel-nodata">
+                                                    <div class="list-group">
+                                                        <a href="javascript:;" class="list-group-item list-group-infomation">Vui lòng thêm lựa chọn vào Đặt Cược của bạn.</a>
+                                                    </div>
+                                                </div>
+                                                <div class="panel-group panel-mybet" aria-multiselectable="true" hidden="">
+                                                    <div class="panel panel-default panel-prebet" hidden="">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title prebet-title "><span id="span-placebet"></span>- <span id="span-title"></span></h4>
+                                                        </div>
+                                                        <div class="panel-body panel-prebet-info">
+                                                            <ul class="list-group">
+                                                                <li class="list-group-item text-left list-group-league" id="li-league"></li>
+                                                                <li class="list-group-item text-left list-group-team" id="li-team-group"><span id="span-home-team"></span><span class="span-word">&nbsp;-vs-&nbsp;</span><span id="span-away-team"></span></li>
+                                                                <li class="list-group-item text-right list-group-betteam" id="span-bet-team"></li>
+                                                                <li class="list-group-item text-right list-group-score"><span id="span-dpball"></span><span id="span-hdpscore"></span>@ <span id="span-bet-odds"></span></li>
+                                                                <li class="list-group-item list-group-aosbox hidden">Ngoại trừ:<span class="aosbox-content" id="span-aosbox-content"></span></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-default panel-mixparlay" hidden="">
+                                                        <div class="panel-heading">
+                                                            <h4 class="panel-title prebet-title "><span id="mixparlay-title">Cược hỗn hợp</span> - <span></span></h4>
+                                                        </div>
+                                                        <div class="panel-body panel-prebet-info" id="parlay-table-group">
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-default panel-input">
+                                                        <div class="panel-body">
+                                                            <div class="input-group">
+                                                                <input type="text" class="form-control form-stake" id="txt-stake" autocomplete="off" placeholder="">
+                                                                <i class="fa fa-clear" id="icon-clear">×</i>
+                                                                <input type="hidden" id="txt-min-bet" value="">
+                                                                <input type="hidden" id="txt-max-bet" value="">
+                                                                <input type="hidden" id="txt-ran-code" value="">
+                                                                <input type="hidden" id="txt-bet-type" value="">
+                                                                <input type="hidden" id="txt-bet-odds" value="">
+																<input type="hidden" id="txt-bet-oddsType" value="">
+                                                                <input type="hidden" id="txt-ismr" value="0">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-default panel-betdetail">
+                                                        <div class="panel-tbody">
+                                                            <table class="table table-condensed table-betdetail" id="table-betdetail" data-expanded="1">
+                                                                <tbody>
+                                                                    <tr hidden="">
+                                                                        <td>Kết hợp</td>
+                                                                        <td class="text-right">
+                                                                            <select id="sel-mixcombo" class="form-control"></select></td>
+                                                                    </tr>
+                                                                    <tr hidden="">
+                                                                        <td>Odds</td>
+                                                                        <td class="text-right"><span id="span-parlay-odds"></span></td>
+                                                                    </tr>
+                                                                    <tr hidden="">
+                                                                        <td>Tổng số tiền cọc</td>
+                                                                        <td class="text-right"><span id="span-combostake"></span></td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td>Thanh Toán Tối Đa</td>
+                                                                        <td class="text-right"><span id="lb-estpayval"></span></td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                    <div class="panel panel-default panel-btngroup">
+                                                        <div class="btn-group" id="bet-btn-group"></div>
+                                                    </div>
+                                                    <div class="panel panel-default panel-prebetsave">
+                                                        <div class="panel-heading alert-tip" hidden="">
+                                                            <div class="list-group">
+                                                                <a href="javascript:;" class="list-group-item">
+                                                                    <i class="fa fa-exclamation-triangle" aria-hidden="true"></i>
+                                                                    <span id="span-tip"></span>
+                                                                </a>
+                                                            </div>
+                                                        </div>
+                                                        <div class="btn-group">
+                                                            <button class="btn btn-success bet-save" id="btn-save">đặt cược</button>
+                                                            <button class="btn btn-info bet-cancel" id="btn-cancel">hủy bỏ</button>
+                                                        </div>
+                                                        <table class="table table-condensed table-limit" data-expanded="1">
+                                                            <tbody>
+                                                                <tr>
+                                                                    <td>Cược tối thiểu：</td>
+                                                                    <td class="text-right"><span id="span-min-bet"></span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td>Cược tối đa：</td>
+                                                                    <td class="text-right"><span id="span-max-bet"></span></td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <div class="checkbox checkbox-auto">
+                                                            <label>
+                                                                <input type="checkbox" id="chk-auto" checked="checked">
+                                                                tự động chấp nhận vé
+                                                            </label>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                            <div role="tabpanel" class="tab-pane tab-menu fade" id="betlist">
+                                                <div class="panel panel-default panel-betlist">
+                                                    <div class="panel-body"><div class="list-group"><a href="#" class="list-group-item list-group-infomation">暂无下注信息</a></div></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--确认下注弹出框 -->
+                        <div class="bg-cover" hidden="">
+                            <div class="panel-group panel-group-confirm">
+                                <div class="panel panel-default panel-prebet-confirm">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-confirm">XÁC NHẬN CƯỢC</h4>
+                                    </div>
+                                    <div class="panel-body">
+                                        <div class="list-group">
+                                            <a href="javascript:;" class="list-group-item"><span>Đặt cược: </span><span id="span-bet-amt">50</span></a>
+                                            <a href="javascript:;" class="list-group-item"><span>Để Giành Chiến Thắng: </span><span class="text-primary" id="span-win-amt">40.00</span></a>
+                                            <a href="javascript:;" class="list-group-item">Tiến hành tiếp tục với đặt cược?</a>
+                                        </div>
+                                        <div class="btn-group">
+                                            <button class="btn btn-success" id="btn-betok">Chỗ đặt cược</button>
+                                            <button class="btn btn-info" id="btn-recall">hủy bỏ</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-9 no-padding">
+                    <div class="main" id="main" style="height: 1032px; min-height: 1032px;">
+                        <div class="main-header" id="main-header">
+                            <div class="navbar navbar-default navbar-fixed-top">
+                                <div id="navbar" class="navbar-collapse collapse">
+                                    <ul class="nav navbar-nav navbar-right">
+                                        <li><a href="javascript:;" data-name="betlist" data-type="report" class="opener">danh sách đã cược</a></li>
+                                        <li><a href="javascript:;" data-name="paymentdaily" data-type="report" class="opener">Giao dịch</a></li>
+                                        <li><a href="javascript:;" data-name="matchresult" data-type="report" class="opener">Kết quả</a></li>
+                                        <li><a href="javascript:;" data-name="setting" data-type="report" class="opener">Tuỳ chọn</a></li>
+                                        <li><a href="javascript:;" data-name="question" data-type="report" class="a-icon opener">
+                                            <span class="icon-top"><i class="fa fa-question"></i></span>
+                                        </a></li>
+                                        <li><a href="javascript:;" class="a-icon" id="sound-onoff" data-allow="False">
+                                            <span class="icon-top"><i class="fa fa-volume-down"></i></span>
+                                        </a></li>
+                                        <li><a href="javascript:;" onclick="OpenLiveStraming()" class="a-icon" title="Truyền Hình Trực Tiếp">
+                                            <span class="icon-top">
+                                                <i class="fa fa-television" aria-hidden="true"></i>
+                                            </span></a></li>
+                                        <li><a href="javascript:;" data-name="message" data-type="report" class="a-icon">
+                                            <span class="icon-top icon-message">
+                                                <i class="fa fa-comment"></i>
+                                                <span class="icon-message-count" id="message-count">220</span>
+                                            </span></a></li>
+                                    </ul>
+                                    <ul class="nav navbar-nav navbar-right">
+                                        <li><a class="static"><span id="timer">2026 Tháng8 19  12:55:50 GMT +8</span></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-content" id="main-content" style="height:0px;">
+                            <iframe name="fraMain" id="mainFrame" src="" style="border: 0px; overflow-x: hidden; width: 100%; height: 1032px;" seamless="seamless"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/new/assets/js/jquery.min.js?v=2407151632"></script>
+    <script src="/new/assets/js/jquery.countdown.min.js?v=2407151632"></script>
+    <script src="/common/javascripts/authTokenManager.js?v=2501061832"></script>
+     <script type="text/javascript">
+         var Lang = "vi-VN";
+         var lang = "vi-VN";
+         InitLang();
+         function InitLang() {
+             var langXmlVersion = "v12606301707vi-VN";
+             if (store.get('langversion') !== langXmlVersion) {
+                 $.ajax({
+                     url: '/lang.aspx?m=' + Math.random(),
+                     type: 'POST',
+                     data: { type: 'load-lang' },
+                     async: false,
+                     beforeSend: AuthTokenManager.SetAuthorizationHeader,
+                     success: function (data) {
+                         data = $.parseJSON(data);
+                         if (Array.isArray(data) && data.length) {
+                             InitLanguageResource(data);
+                             store.set("langversion", langXmlVersion);
+                             store.set("loadedlang", lang);
+                         }
+                     }
+                 });
+             } 
+         }
+
+         function InitLanguageResource(data) {
+             var langObject = data.reduce(function (obj, item) {
+                 obj[item.Name] = item.Value;
+                 return obj;
+             }, {});
+             localStorage.setItem('langResource', JSON.stringify(langObject));
+         }
+
+     </script>
+    
+    <script src="/new/assets/js/compressed/leftpanel.min.js?v=2608111557"></script>
+    <script src="/new/assets/js/compressed/check.min.js?v=2608111557"></script>
+    
+
+    <script type="text/javascript">
+        var isLogin = 'True';
+        var IsCookieless = false;
+  
+        var IsAllowOtherSports = 'True';
+        var defaultBetView = '2';
+        var SiteRootUrl = '//dm.fts368.com/';
+        var SHOWFORECASTSUM = 'true'
+        var SHOWBETCONFIRM = 'true';
+        var IsForTradeInWS = 'true'
+        var CommissionType = 'A';
+        var curLang = 'vi-VN';
+        var ccode = '53554B535C5B515D56544545515751505F45513203065545170354520B050600';
+        var defaultBetStake = '10';
+        var betViewMapJson = ',Cược chấp &amp; tài xỉu ,Tỷ Số Chính Xác,Lẻ/Chẵn,cược đội vô địch,Cược hỗn hợp,1D2D,Bàn đầu/Bàn cuối,Nửa trận / Toàn trận,1X2,,Tổng Bàn thắng';
+        var sportsMapJson = '{"S":"bóng đá","34D":"3D / 4D","12D":"1D / 2D","BB":"Bóng rổ","TN":"Quần vợt","ES":"E-Sports","VS":"Thể thao ảo","CK":"Môn crikê","VB":"Bóng chuyền","BA":"Cầu lông","TT":"Bóng Bàn","BE":"Bóng chày","UF":"Bóng bầu dục Mỹ","RB":"Bóng bầu dục Anh","IH":"Khúc côn cầu trên băng","HK":"Khúc côn cầu trên cỏ","GF":"Đánh gôn","MT":"Quyền Thái","GP":"Thể Thao Môtô","NS":"Bi-a/Bida","BX":"Đấm bốc/MMA","HB":"Bóng Ném","NB":"Bóng lưới","RU":"Rugby Union","PL":"Pool","BL":"Billiard","FS":"Bóng Đá Trong Nhà","BC":"Bóng Đá Bãi Biển","WP":"Bóng nước","MN":"Swimming","DT":"Phi tiêu","CY":"Đua Xe Đạp","AT":"Điền Kinh","AR":"Archery","CH":"Chess","DV":"Diving","EQ":"Equestrian","CN":"Canoeing","CS":"Combat Sports","GM":"Gymnastics","FL":"Floor Ball","NT":"Thể thao mới lạ","OL":"Olympic","QQ":"Squash","WG":"Weightlifting","WI":"Thể thao mùa đông","WS":"Speedway","OT":"Khác","ET":"Giải Trí","PO":"Politics","FB":"Financial Bets","MIX":"Cược hỗn hợp","OUT":"cược đội vô địch","All":"Tất cả"}';
+        var showBetConfirm = 'true'
+        var IsAllowParlay2Selection = 'true';
+        var isTradeInByUser = 'True';        
+        var zi = 'gd01tn00nqem';
+        var timediff = new Date() - new Date('Wed, 19 Aug 2026 12:52:12 ');
+        var partnerName = 'k56k11506209';
+        var firstName = "k56k11506209";
+        var isShowPrint = false;
+        var CurrentLanguage = 'vi-VN';
+        //IgnoreScoreSports
+        var IgnoreScoreSportsType = "BB|TN|BA|GF|CK|VB|NS|GP|DT|BX|QQ|TT|MT|ES|HB|NB|BE|RB|MT|CK|IH|HK|PL|BL";
+        var clientIP = '2a09%3abac1%3a7ae0%3a50%3a%3a';
+        var adsImgClickUrl = "https://www.368connect.com/CMD_2026_World_Cup_Kickoff_Carnival/?lang=vi-VN";
+        //VirtualSports
+        var ISLOGIN = true;
+        var UserName = "gd01tn00nqem";
+        var UserSession = "xnybi413yy0dzb1b1q32p3a0";
+        var TXT_PlsLogin = "Xin vui lòng đăng nhập trước";
+        var VirtualSportsMapJson = '{"S":"Bóng đá ảo","VFEC":"Euro Cup bóng đá ảo","VFCC":"Champions Cup bóng đá ảo","VFAS":"Asian Cup bóng đá ảo","VFLM":"Giải bóng đá ảo","VFWC":"World Cup bóng đá ảo","BB":"Bóng rổ ảo","VFNC":"Cup bóng đá quốc gia ảo","VBL":"Giải bóng rổ ảo"}';
+        var isShowVirtualSportsMenu = false;
+
+        $(function () {
+		
+            StartTime();
+            LoadCheckBetList();
+            InitMainEvent();
+            SetMainStyle();
+            ShowLoginInfo();
+            InitMsgCount();
+            initAds();
+        });
+
+        function InitMainEvent() {
+            $(window).bind('resize', function () {
+                SetMainStyle();
+            });
+
+            $(document).off('click', '#main-header a.opener');
+            $(document).off('click', '#sound-onoff');
+            $(document).off('click', '#main-header a .icon-message');
+            $(document).off('click', '#btn-classic');
+
+            $(document).on('click', '#main-header a.opener', function () {
+                var name = $(this).attr("data-name");
+                var url = '/new/member/main.aspx?page=' + name;
+                var type = $(this).attr('data-type');
+                window.open(url, type, 'left=0px, top=0px, width=1040, height=768, scrollbars=yes, resizable=yes');
+            });
+            $(document).on('click', '#sound-onoff', function () {
+                setScoreSoundOnOff(this);
+            });
+            $(document).on('click', '#main-header a .icon-message', function () {
+                TopMessage.OpenMsg(false, $(this).parent().attr('data-name'), $(this).parent().attr('data-type'));
+            });
+            $(document).on('click', '#btn-classic', function () {
+                $.cookie("View_Name", 'v1', { expires: 365, path: '/' })
+                var url = ' /DomainNames/dm/home.aspx';
+                location = url;
+            });
+        }
+
+        function ShowLoginInfo() {
+            if (isLogin == "False") {
+                $('.panel-profile').hide();
+                $('#li-betlist').hide();
+                $('#li-prebet').hide();
+                $('.panel-forecast').hide();
+                $('#main-header').hide();
+                $('#main-content').css('margin-top', '0');
+                $('.adsConatiner').hide();
+            }
+        }
+
+        function SetMainStyle() {
+            var dheight = $(window).height();
+            var mheight = dheight;
+            $('#left').css('height', mheight).css('min-height', mheight);
+            $('#main').css('height', mheight).css('min-height', mheight);
+            $('#mainFrame').css('height', mheight);
+        }
+
+
+
+        function LoadCheckBetList() {
+            if (isLogin == "True") {
+                CheckAndLoadAllBetList();
+            }
+        }
+
+        function setScoreSoundOnOff(ele) {
+            if (!isLogin) return;
+
+            var ISSCORESOUNDON = false;
+            if (!CheckTollete('setScoreSoundOnOff', 2)) return false;
+            ISSCORESOUNDON = !ISSCORESOUNDON;
+
+            var allow = $(ele).attr('data-allow');
+            if (allow == "True") {
+                $(ele).find('span i').removeClass('fa-volume-up').addClass('fa-volume-down');
+                $(ele).attr('data-allow', 'False');
+                ISSCORESOUNDON = true;
+            } else {
+                $(ele).find('span i').removeClass('fa-volume-down').addClass('fa-volume-up');
+                $(ele).attr('data-allow', 'True');
+                ISSCORESOUNDON = false;
+            }
+
+            $.ajax({
+                url: "/member/lists/settings.aspx",
+                type: "POST",
+                data: { IsSoundOn: (ISSCORESOUNDON ? 1 : 0) },
+                beforeSend: AuthTokenManager.SetAuthorizationHeader
+            });
+        }
+    </script>
+    <script type="text/javascript">
+        var currentBrand = 'dm';
+        var url = '/Main/LiveStraming.aspx?&cip=' + clientIP + '&language=' + lang;
+
+        var topheight = (screen.height - 680) / 2; //离顶部距离
+        var leftheight = (screen.width - 880) / 2; //离左边距离 
+        var openNewWindowOptions = {
+            name: 'LiveStraming',
+            width: 1024,
+            height: 768,
+            left: 0,
+            top: 0
+        };
+
+        var liveTVobj = new function () {
+            var that = this
+            this.count = 5
+            this.windows = []
+            this.checkwindows = function (obj, url, targetWndName, val) {
+                targetWndName = "api_V2" + currentBrand + targetWndName
+                var wnd = null
+                var noclosecount = 0
+                for (var i = 0; i < that.windows.length; i++) {
+                    if (!that.windows[i].closed) {
+                        noclosecount++
+                    }
+                    if (that.windows[i].name == targetWndName) {
+                        wnd = that.windows[i]
+                    }
+                }
+                if (noclosecount == 5 && wnd == null) {
+                    alert(GetLang("streamingUpperlimit"))
+                    return true
+                }
+
+                obj = window.open(url, targetWndName, val)
+
+                if (wnd == null) {
+                    that.windows.add(obj)
+                }
+                else {
+                    wnd = obj
+                }
+
+                console.log(obj, that.windows)
+                return false
+            }
+            this.remove = function (obj) {
+                console.log("CLOSE")
+                for (var i = 0; i < that.windows.length; i) {
+                    if (obj.name == that.windows[i].name) {
+                        that.windows.splice(i, 1);
+                        break;
+                    }
+                }
+            }
+            this.closeAll = function () {
+                for (var i = 0; i < that.windows.length; i++) {
+                    var wnd = that.windows[i]
+
+                    if (wnd && !wnd.closed) {
+                        wnd.close()
+                    }
+                }
+            }
+        }
+
+        function openNewWindows(url, options) {
+            $.extend(openNewWindowOptions, options);
+            if (options.name = 'LiveStreaming') {
+                var wnd = null
+                liveTVobj.checkwindows(wnd, url, openNewWindowOptions.name, 'left=' + openNewWindowOptions.left + 'px, top=' + openNewWindowOptions.topInit + 'px, width=' + openNewWindowOptions.width + ', height=' + openNewWindowOptions.height + ', scrollbars=yes, location=no, menubar=no, titlebar=no, hotkeys=no, toolbars=no, status =no, resizable=yes');
+            } else {
+                window.open(url, openNewWindowOptions.name, 'left=' + openNewWindowOptions.left + 'px, top=' + openNewWindowOptions.topInit + 'px, width=' + openNewWindowOptions.width + ', height=' + openNewWindowOptions.height + ', scrollbars=yes, location=no, menubar=no, titlebar=no, hotkeys=no, toolbars=no, status =no, resizable=yes');
+            }
+            return false;
+        }
+
+        function OpenLiveStraming() {
+            Browser();
+        }
+
+        function Browser() {
+            var Sys = {};
+            var ua = navigator.userAgent.toLowerCase();
+            var s;
+            (s = ua.match(/msie ([\d.]+)/)) ? Sys.ie = s[1] :
+                (s = ua.match(/firefox\/([\d.]+)/)) ? Sys.firefox = s[1] :
+                    (s = ua.match(/chrome\/([\d.]+)/)) ? Sys.chrome = s[1] :
+                        (s = ua.match(/opera.([\d.]+)/)) ? Sys.opera = s[1] :
+                            (s = ua.match(/version\/([\d.]+).*safari/)) ? Sys.safari = s[1] : 0;
+            if (Sys.safari) {
+                openNewWindows(url, { name: 'LiveStreaming', width: 1128, height: 522, left: leftheight, top: topheight });
+            } else {
+                openNewWindows(url, { name: 'LiveStreaming', width: 1128, height: 442, left: leftheight, top: topheight });
+            }
+        }
+    </script>
+
+
+
+</body></html>

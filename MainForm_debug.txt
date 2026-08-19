@@ -1,0 +1,232 @@
+Xelaju MC (N) - Diriangen FC (Scheduled): SABA=True CMD=False UG=True
+Real Esteli - Herediano (Scheduled): SABA=True CMD=False UG=True
+Pháp (PG) - Anh (PG) (Live): SABA=True CMD=False UG=False
+Tây Ban Nha (PG) - Argentina (PG) (Live): SABA=True CMD=False UG=False
+Pháp (PG) - Maroc (PG) (Live): SABA=True CMD=False UG=False
+Argentina (PG) - Liverpool (PG) (Live): SABA=True CMD=False UG=False
+Manchester City (PG) - Anh (PG) (Live): SABA=True CMD=False UG=False
+Bồ Đào Nha (PG) - Pháp (PG) (Live): SABA=True CMD=False UG=False
+Arsenal (PG) - Atletico de Madrid (PG) (Live): SABA=True CMD=False UG=False
+Paris Saint Germain (PG) - Bayern Munchen (PG) (Live): SABA=True CMD=False UG=False
+Liverpool (PG) - Crystal Palace (PG) (Live): SABA=True CMD=False UG=False
+Manchester United (PG) - Brentford (PG) (Live): SABA=True CMD=False UG=False
+CLB Công an TP. Hồ Chí Minh (PG) - CLB Thanh Hóa (PG) (Live): SABA=True CMD=False UG=False
+CLB Công an TP. Hồ Chí Minh (PG) - CLB Hoàng Anh Gia Lai (PG) (Live): SABA=True CMD=False UG=False
+CLB Hải Phòng (PG) - CLB Sông Lam Nghệ An (PG) (Live): SABA=True CMD=False UG=False
+River Plate (PG) - Inter Milan (PG) (Live): SABA=True CMD=False UG=False
+Boca Juniors (PG) - Monterrey (PG) (Live): SABA=True CMD=False UG=False
+Việt Nam - Malaysia (Live): SABA=True CMD=True UG=False
+Shanghai Port FC - Dalian Yingbo (Live): SABA=True CMD=True UG=True
+APIA Leichhardt FC - Melbourne Victory (Live): SABA=True CMD=True UG=False
+APIA Leichhardt FC - Melbourne Victory (Live): SABA=True CMD=True UG=False
+Preston Lions - Melbourne City FC (Trẻ) (Live): SABA=True CMD=True UG=False
+Gimpo FC - Gimcheon Sangmu FC (Live): SABA=True CMD=True UG=False
+Ulsan Citizen FC - Gwangju FC (Live): SABA=True CMD=True UG=False
+Chungnam Asan - Daejeon Hana Citizen (Live): SABA=True CMD=True UG=False
+Pohang Steelers - Jinju Citizen FC (Live): SABA=True CMD=True UG=False
+Jeonbuk Hyundai Motors - Dangjin Citizen FC (Live): SABA=True CMD=True UG=False
+FC Anyang - Jeju SK (Live): SABA=True CMD=True UG=False
+Gangwon FC - Seongnam FC (Live): SABA=True CMD=True UG=False
+Busan I.Park - Bucheon FC 1995 (Live): SABA=True CMD=True UG=False
+Gimpo FC - Gimcheon Sangmu FC (Live): SABA=True CMD=True UG=False
+Chungnam Asan - Daejeon Hana Citizen (Live): SABA=True CMD=True UG=False
+FC Anyang - Jeju SK (Live): SABA=True CMD=True UG=False
+Gangwon FC - Seongnam FC (Live): SABA=True CMD=True UG=False
+Busan I.Park - Bucheon FC 1995 (Live): SABA=True CMD=True UG=False
+Atletico de Madrid - Malaga (Live): SABA=True CMD=True UG=True
+NEC Nijmegen - Bodo Glimt (Live): SABA=True CMD=True UG=True
+Celtic - LASK Linz (Live): SABA=True CMD=True UG=True
+Slovan Bratislava - NK Celje (Live): SABA=True CMD=True UG=True
+Hapoel Beer Sheva (N) - Sabah Baku (Live): SABA=True CMD=True UG=True
+Bodo Glimt - NEC Nijmegen (Live): SABA=True CMD=True UG=False
+LASK Linz - Celtic (Live): SABA=True CMD=True UG=False
+NK Celje - Slovan Bratislava (Live): SABA=True CMD=True UG=False
+Sabah Baku - Hapoel Beer Sheva (Live): SABA=True CMD=True UG=False
+PFC Krylia Sovetov - Zenit St. Petersburg (Live): SABA=True CMD=True UG=False
+Rubin Kazan - Spartak Moscow (Live): SABA=True CMD=True UG=False
+Dynamo Moscow - FK Krasnodar (Live): SABA=True CMD=True UG=False
+Mansfield Town - Manchester City U21 (Live): SABA=True CMD=True UG=False
+KAMAZ Naberezhnye Chelny - Tekstilshchik Ivanovo (Live): SABA=True CMD=True UG=False
+FC Veles Moscow - Nizhny Novgorod (Live): SABA=True CMD=True UG=False
+FC Maxline Vitebsk - FC Baranovichi (Live): SABA=True CMD=True UG=False
+FC Altai Oskemen - Ordabasy (Live): SABA=True CMD=True UG=False
+FK Zhenis - Kaisar Kyzylorda (Live): SABA=True CMD=True UG=False
+Farnborough - Chesham United (Live): SABA=True CMD=True UG=False
+Mamelodi Sundowns - Marumo Gallants FC (Live): SABA=True CMD=True UG=False
+AGMK - Dinamo Samarqand (Live): SABA=True CMD=True UG=False
+Mashal Muborak - FK Andijon (Live): SABA=True CMD=True UG=False
+Moreirense U23 - Famalicao U23 (Live): SABA=True CMD=True UG=False
+D.C. United - New England Revolution (Live): SABA=True CMD=True UG=True
+Columbus Crew - CF Montreal (Live): SABA=True CMD=True UG=True
+New York Red Bulls - Nashville SC (Live): SABA=True CMD=True UG=True
+Toronto FC - Charlotte FC (Live): SABA=True CMD=True UG=True
+Orlando City SC - Chicago Fire (Live): SABA=True CMD=True UG=True
+Philadelphia Union - Inter Miami CF (Live): SABA=True CMD=True UG=True
+FC Cincinnati - New York City FC (Live): SABA=True CMD=True UG=True
+Sporting Kansas City - St Louis City SC (Live): SABA=True CMD=True UG=True
+Minnesota United FC - Atlanta United FC (Live): SABA=True CMD=True UG=True
+Colorado Rapids - Los Angeles FC (Live): SABA=True CMD=True UG=True
+Seattle Sounders - Austin FC (Live): SABA=True CMD=True UG=True
+Real Salt Lake - FC Dallas (Live): SABA=True CMD=True UG=True
+Vancouver Whitecaps FC - Houston Dynamo (Live): SABA=True CMD=True UG=True
+Portland Timbers - San Diego FC (Live): SABA=True CMD=True UG=True
+L.A Galaxy - San Jose Earthquakes (Live): SABA=True CMD=True UG=True
+Cerro Porteno - Palmeiras SP (Live): SABA=True CMD=True UG=True
+Coquimbo Unido - CA Platense (Live): SABA=True CMD=True UG=True
+Flamengo RJ - Cruzeiro MG (Live): SABA=True CMD=True UG=True
+Cerro Porteno - Palmeiras SP (Live): SABA=True CMD=True UG=False
+Coquimbo Unido - CA Platense (Live): SABA=True CMD=True UG=False
+Flamengo RJ - Cruzeiro MG (Live): SABA=True CMD=True UG=False
+Atletico Mineiro - Red Bull Bragantino SP (Live): SABA=True CMD=True UG=False
+Montevideo City Torque - Club Atletico Tigre (Live): SABA=True CMD=True UG=False
+Independiente Santa Fe - CA River Plate (Live): SABA=True CMD=True UG=False
+Atletico Mineiro - Red Bull Bragantino SP (Live): SABA=True CMD=True UG=False
+Montevideo City Torque - Club Atletico Tigre (Live): SABA=True CMD=True UG=False
+Racing Club (N) - Belgrano (Live): SABA=True CMD=True UG=False
+Racing Club - Belgrano (Live): SABA=True CMD=True UG=False
+Fortaleza CE - Sao Bernardo SP (Live): SABA=True CMD=True UG=False
+Avai SC - Sport Club do Recife PE (Live): SABA=True CMD=True UG=False
+Vila Nova GO - Ponte Preta SP (Live): SABA=True CMD=True UG=False
+Cuiaba MT - Operario Ferroviario EC (Live): SABA=True CMD=True UG=False
+Botafogo SP - Criciuma EC SC (Live): SABA=True CMD=True UG=False
+Academia del Balompie Boliviano - Real Potosi (Live): SABA=True CMD=True UG=False
+Independiente Petrolero - Blooming Santa Cruz (Live): SABA=True CMD=True UG=False
+Aguilas Doradas - Llaneros SA (Live): SABA=True CMD=True UG=False
+Cucuta Deportivo - Internacional de Bogota (Live): SABA=True CMD=True UG=False
+Chacarita Juniors - CA Guemes (Live): SABA=True CMD=True UG=False
+Atletico Barinas - Zamora FC (Live): SABA=True CMD=True UG=False
+Bolivar Sports Club - Dynamo Puerto FC (Live): SABA=True CMD=True UG=False
+Aragua FC - Barquisimeto SC (Live): SABA=True CMD=True UG=False
+Monagas SC - Mineros De Guayana (Live): SABA=True CMD=True UG=False
+Atletico Avila (N) - Deportivo Miranda (Live): SABA=True CMD=True UG=False
+Deportivo Lara - Deportivo Rayo Zuliano (Live): SABA=True CMD=True UG=False
+Phoenix Rising FC - Colorado Springs Switchbacks FC (Live): SABA=True CMD=True UG=False
+Atletico Ottawa - Vancouver FC (Live): SABA=True CMD=True UG=False
+Forge FC - FC Supra du Quebec (Live): SABA=True CMD=True UG=False
+Tigres FC - Envigado FC (Live): SABA=True CMD=True UG=False
+Patriotas Boyaca - Orsomarso SC (Live): SABA=True CMD=True UG=False
+Vietnam - Over - Vietnam - Under (Live): SABA=False CMD=True UG=False
+Malaysia - Over - Malaysia - Under (Live): SABA=False CMD=True UG=False
+Vietnam (00:00-15:00) - Malaysia (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Vietnam (15:01-30:00) - Malaysia (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Vietnam (45:01-60:00) - Malaysia (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Vietnam (60:01-75:00) - Malaysia (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Shanghai Port FC - Over - Shanghai Port FC - Under (Live): SABA=False CMD=True UG=False
+Dalian Yingbo - Over - Dalian Yingbo - Under (Live): SABA=False CMD=True UG=False
+Shanghai Port FC (00:00-15:00) - Dalian Yingbo (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Shanghai Port FC (15:01-30:00) - Dalian Yingbo (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Shanghai Port FC (45:01-60:00) - Dalian Yingbo (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Shanghai Port FC (60:01-75:00) - Dalian Yingbo (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Azzurri United FC - Port Darwin (Live): SABA=False CMD=True UG=False
+Fencibles United - Auckland United (Live): SABA=False CMD=True UG=False
+Barcelona - Al Ahly Cairo (Live): SABA=False CMD=True UG=False
+Atletico de Madrid - Over - Atletico de Madrid - Under (Live): SABA=False CMD=True UG=False
+Malaga - Over - Malaga - Under (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (00:00-15:00) - Malaga (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (15:01-30:00) - Malaga (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (45:01-60:00) - Malaga (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (60:01-75:00) - Malaga (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (No.of Corners) - Malaga (No.of Corners) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (1st Corner) - Malaga (1st Corner) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (Total Bookings) - Malaga (Total Bookings) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (1st Booking) - Malaga (1st Booking) (Live): SABA=False CMD=True UG=False
+Atletico de Madrid (Total Goals Minutes) - Malaga (Total Goals Minutes) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen - Over - NEC Nijmegen - Under (Live): SABA=False CMD=True UG=False
+Bodo Glimt - Over - Bodo Glimt - Under (Live): SABA=False CMD=True UG=False
+Celtic - Over - Celtic - Under (Live): SABA=False CMD=True UG=False
+LASK Linz - Over - LASK Linz - Under (Live): SABA=False CMD=True UG=False
+Slovan Bratislava - Over - Slovan Bratislava - Under (Live): SABA=False CMD=True UG=False
+NK Celje - Over - NK Celje - Under (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva - Over - Hapoel Beer Sheva - Under (Live): SABA=False CMD=True UG=False
+Sabah Baku - Over - Sabah Baku - Under (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (00:00-15:00) - Bodo Glimt (00:00-15:00) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (15:01-30:00) - Bodo Glimt (15:01-30:00) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (45:01-60:00) - Bodo Glimt (45:01-60:00) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (60:01-75:00) - Bodo Glimt (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Celtic (00:00-15:00) - LASK Linz (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Celtic (15:01-30:00) - LASK Linz (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Celtic (45:01-60:00) - LASK Linz (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Celtic (60:01-75:00) - LASK Linz (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (00:00-15:00) - NK Celje (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (15:01-30:00) - NK Celje (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (45:01-60:00) - NK Celje (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (60:01-75:00) - NK Celje (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (00:00-15:00) - Sabah Baku (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (15:01-30:00) - Sabah Baku (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (45:01-60:00) - Sabah Baku (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (60:01-75:00) - Sabah Baku (60:01-75:00) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (No.of Corners) - Bodo Glimt (No.of Corners) (Live): SABA=False CMD=True UG=False
+NEC Nijmegen (1st Corner) - Bodo Glimt (1st Corner) (Live): SABA=False CMD=True UG=False
+Celtic (No.of Corners) - LASK Linz (No.of Corners) (Live): SABA=False CMD=True UG=False
+Celtic (1st Corner) - LASK Linz (1st Corner) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (No.of Corners) - NK Celje (No.of Corners) (Live): SABA=False CMD=True UG=False
+Slovan Bratislava (1st Corner) - NK Celje (1st Corner) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (No.of Corners) - Sabah Baku (No.of Corners) (Live): SABA=False CMD=True UG=False
+Hapoel Beer Sheva (1st Corner) - Sabah Baku (1st Corner) (Live): SABA=False CMD=True UG=False
+Werder Bremen II - SC Weiche Flensburg 08 (Live): SABA=False CMD=True UG=False
+Niki Volou - Panionios (Live): SABA=False CMD=True UG=False
+FC Kalamata (N) - Panetolikos (Live): SABA=False CMD=True UG=False
+Sunderland U21 - PSV Eindhoven U21 (Live): SABA=False CMD=True UG=False
+Columbus Crew - Over - Columbus Crew - Under (Live): SABA=False CMD=True UG=False
+CF Montreal - Over - CF Montreal - Under (Live): SABA=False CMD=True UG=False
+Sporting Kansas City - Over - Sporting Kansas City - Under (Live): SABA=False CMD=True UG=False
+St Louis City SC - Over - St Louis City SC - Under (Live): SABA=False CMD=True UG=False
+Vancouver Whitecaps FC - Over - Vancouver Whitecaps FC - Under (Live): SABA=False CMD=True UG=False
+Houston Dynamo - Over - Houston Dynamo - Under (Live): SABA=False CMD=True UG=False
+L.A Galaxy - Over - L.A Galaxy - Under (Live): SABA=False CMD=True UG=False
+San Jose Earthquakes - Over - San Jose Earthquakes - Under (Live): SABA=False CMD=True UG=False
+Columbus Crew (00:00-15:00) - CF Montreal (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Columbus Crew (15:01-30:00) - CF Montreal (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Columbus Crew (45:01-60:00) - CF Montreal (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Columbus Crew (60:01-75:00) - CF Montreal (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Sporting Kansas City (00:00-15:00) - St Louis City SC (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Sporting Kansas City (15:01-30:00) - St Louis City SC (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Sporting Kansas City (45:01-60:00) - St Louis City SC (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Sporting Kansas City (60:01-75:00) - St Louis City SC (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Vancouver Whitecaps FC (00:00-15:00) - Houston Dynamo (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Vancouver Whitecaps FC (15:01-30:00) - Houston Dynamo (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Vancouver Whitecaps FC (45:01-60:00) - Houston Dynamo (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Vancouver Whitecaps FC (60:01-75:00) - Houston Dynamo (60:01-75:00) (Live): SABA=False CMD=True UG=False
+L.A Galaxy (00:00-15:00) - San Jose Earthquakes (00:00-15:00) (Live): SABA=False CMD=True UG=False
+L.A Galaxy (15:01-30:00) - San Jose Earthquakes (15:01-30:00) (Live): SABA=False CMD=True UG=False
+L.A Galaxy (45:01-60:00) - San Jose Earthquakes (45:01-60:00) (Live): SABA=False CMD=True UG=False
+L.A Galaxy (60:01-75:00) - San Jose Earthquakes (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Cerro Porteno - Over - Cerro Porteno - Under (Live): SABA=False CMD=True UG=False
+Palmeiras SP - Over - Palmeiras SP - Under (Live): SABA=False CMD=True UG=False
+Coquimbo Unido - Over - Coquimbo Unido - Under (Live): SABA=False CMD=True UG=False
+CA Platense - Over - CA Platense - Under (Live): SABA=False CMD=True UG=False
+Flamengo RJ - Over - Flamengo RJ - Under (Live): SABA=False CMD=True UG=False
+Cruzeiro MG - Over - Cruzeiro MG - Under (Live): SABA=False CMD=True UG=False
+Cerro Porteno (00:00-15:00) - Palmeiras SP (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Cerro Porteno (15:01-30:00) - Palmeiras SP (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Cerro Porteno (45:01-60:00) - Palmeiras SP (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Cerro Porteno (60:01-75:00) - Palmeiras SP (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Coquimbo Unido (00:00-15:00) - CA Platense (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Coquimbo Unido (15:01-30:00) - CA Platense (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Coquimbo Unido (45:01-60:00) - CA Platense (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Coquimbo Unido (60:01-75:00) - CA Platense (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Flamengo RJ (00:00-15:00) - Cruzeiro MG (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Flamengo RJ (15:01-30:00) - Cruzeiro MG (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Flamengo RJ (45:01-60:00) - Cruzeiro MG (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Flamengo RJ (60:01-75:00) - Cruzeiro MG (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Atletico Mineiro - Over - Atletico Mineiro - Under (Live): SABA=False CMD=True UG=False
+Red Bull Bragantino SP - Over - Red Bull Bragantino SP - Under (Live): SABA=False CMD=True UG=False
+Montevideo City Torque - Over - Montevideo City Torque - Under (Live): SABA=False CMD=True UG=False
+Club Atletico Tigre - Over - Club Atletico Tigre - Under (Live): SABA=False CMD=True UG=False
+Independiente Santa Fe - Over - Independiente Santa Fe - Under (Live): SABA=False CMD=True UG=False
+CA River Plate - Over - CA River Plate - Under (Live): SABA=False CMD=True UG=False
+Atletico Mineiro (00:00-15:00) - Red Bull Bragantino SP (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Atletico Mineiro (15:01-30:00) - Red Bull Bragantino SP (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Atletico Mineiro (45:01-60:00) - Red Bull Bragantino SP (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Atletico Mineiro (60:01-75:00) - Red Bull Bragantino SP (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Montevideo City Torque (00:00-15:00) - Club Atletico Tigre (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Montevideo City Torque (15:01-30:00) - Club Atletico Tigre (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Montevideo City Torque (45:01-60:00) - Club Atletico Tigre (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Montevideo City Torque (60:01-75:00) - Club Atletico Tigre (60:01-75:00) (Live): SABA=False CMD=True UG=False
+Independiente Santa Fe (00:00-15:00) - CA River Plate (00:00-15:00) (Live): SABA=False CMD=True UG=False
+Independiente Santa Fe (15:01-30:00) - CA River Plate (15:01-30:00) (Live): SABA=False CMD=True UG=False
+Independiente Santa Fe (45:01-60:00) - CA River Plate (45:01-60:00) (Live): SABA=False CMD=True UG=False
+Independiente Santa Fe (60:01-75:00) - CA River Plate (60:01-75:00) (Live): SABA=False CMD=True UG=False
+England (V) - Italy (V) (Scheduled): SABA=False CMD=False UG=True
+Croatia (V) - Denmark (V) (Scheduled): SABA=False CMD=False UG=True
+Poland (V) - Hungary (V) (Scheduled): SABA=False CMD=False UG=True
